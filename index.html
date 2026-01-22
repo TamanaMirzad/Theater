@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Movie Theater Screen</title>
+    <link rel="stylesheet" href="css/style.css">
+   
+</head>
+<body>
+   
+    <div class="marquee"><h1>Welcome to my webage</h1></div>
+    <h2 class="cinema-heading">🎬silent waves Theater📽🍟</h2>
+    <h4 class="cinema-heading">Tamana Mirzad</h4>
+    <hr>
+    <section class="video-section">
+        <video id="myVideo" controls width="640" height="360">
+            <source src="Media/video.mp4" type="video/mp4">
+            
+            </video>
+            <div class="buttons">
+                <button onclick="playAgain()">Play Again</button>
+                <button onclick="rateMovie()">Rate Movie</button>
+                </div>
+            </section>
+            <script>
+                function playAgain(){
+                    const video = document.getElementById("myVideo");
+                    video.currentTime = 0;
+                    video.play();
+                } 
+                function rateMovie(){
+                    let rating = prompt("please rate from 1 to 5:");
+                    if(rating >= 1 && rating <= 5){
+                        alert ("thank you for rating" + rating + " you!");
+                    }
+                    else{
+                        alert("please inter number from 1 to 5.");
+                    }
+                }
+                </script>
+</body>
+</html>
